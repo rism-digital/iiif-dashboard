@@ -218,6 +218,13 @@
       "imageInfoUrl": "https://iiif.ub.uni-leipzig.de/iiif/j2k/0000/0552/0000055260/00000205.jpx/info.json"
     },
     {
+      "id": "manuscriptorium",
+      "name": "Manuscriptorium",
+      "homepage": "https://www.manuscriptorium.com/",
+      "manifestUrl": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/8/AIPDIG-NKCR__59_R_5117___3CT9NH8-cs/",
+      "imageInfoUrl": "https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__59_R_5117___3CT9NH8-cs/ID000FC/info.json"
+    },
+    {
       "id": "mdz-nbn-resolving-de",
       "name": "mdz-nbn-resolving.de",
       "homepage": "https://mdz-nbn-resolving.de/",
@@ -402,8 +409,15 @@
       "id": "www-e-manuscripta-ch",
       "name": "www.e-manuscripta.ch",
       "homepage": "https://www.e-manuscripta.ch/",
-      "manifestUrl": "https://www.e-manuscripta.ch/i3f/v20/4669156/manifest",
-      "imageInfoUrl": "https://www.e-manuscripta.ch/i3f/v20/4669181/info.json"
+      "manifestUrl": "https://www.e-manuscripta.ch/i3f/v20/776305/manifest",
+      "imageInfoUrl": "https://www.e-manuscripta.ch/i3f/v20/776753/info.json"
+    },
+    {
+      "id": "www-e-rara-ch",
+      "name": "www.e-rara.ch",
+      "homepage": "https://www.e-rara.ch/",
+      "manifestUrl": "https://www.e-rara.ch/i3f/v20/5284446/manifest",
+      "imageInfoUrl": "https://www.e-rara.ch/i3f/v20/5284449/info.json"
     },
     {
       "id": "yale-collections",
