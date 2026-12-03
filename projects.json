@@ -153,6 +153,13 @@
       "imageInfoUrl": "https://media.getty.edu/iiif/image/7188ce2a-080e-48b8-8a7a-6878d2a2da78/info.json"
     },
     {
+      "id": "glam-uwr-edu-pl",
+      "name": "GLAM (University of Wrocław)",
+      "homepage": "https://glam.uwr.edu.pl/",
+      "manifestUrl": "https://glam.uwr.edu.pl/iiif/RKP_I_F_417_5260/manifest",
+      "imageInfoUrl": "https://glam.uwr.edu.pl/iiif/image-api/RKP_I_F_417_5260_0001/info.json"
+    },
+    {
       "id": "iiif-lib-harvard-edu",
       "name": "Harvard University",
       "homepage": "https://iiif.lib.harvard.edu/",
@@ -188,6 +195,13 @@
       "homepage": "https://iiif.rism.digital/",
       "manifestUrl": "https://iiif.rism.digital/manifest/ch/400014417.json",
       "imageInfoUrl": "https://iiif.rism.digital/image/ch/400014417/pyr_00000400014417-0001.tif/info.json"
+    },
+    {
+      "id": "irht-cnrs",
+      "name": "IRHT/CNRS",
+      "homepage": "https://www.irht.cnrs.fr/",
+      "manifestUrl": "https://api.irht.cnrs.fr/ark:/63955/f4o4g2q0r0ej/manifest.json",
+      "imageInfoUrl": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vpi1b2sxps52/info.json"
     },
     {
       "id": "jmms-iccu-sbn-it",
