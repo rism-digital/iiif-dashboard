@@ -111,9 +111,9 @@
     {
       "id": "ecodices",
       "name": "e-codices",
-      "homepage": "https://e-codices.unifr.ch/",
-      "manifestUrl": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0390/manifest.json",
-      "imageInfoUrl": "https://www.e-codices.unifr.ch/loris/csg/csg-0390/csg-0390_001.jp2/info.json"
+      "homepage": "https://e-codices.ch/",
+      "manifestUrl": "https://e-codices.ch/metadata/iiif/csg-0390/manifest.json",
+      "imageInfoUrl": "https://media.e-codices.ch/iip/csg/csg-0390/csg-0390_001.jp2/info.json"
     },
     {
       "id": "figgy-princeton-edu",
